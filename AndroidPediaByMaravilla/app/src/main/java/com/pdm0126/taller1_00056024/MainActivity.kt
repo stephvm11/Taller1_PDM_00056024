@@ -1,0 +1,28 @@
+package com.pdm0126.taller1_00056024
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import com.pdm0126.taller1_00056024.ui.theme.AndroidPediaByMaravillaTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            AndroidPediaByMaravillaTheme {
+                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    AndroidPediaApp()
+                }
+            }
+        }
+    }
+}
